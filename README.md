@@ -1,2 +1,2 @@
 # casual-death
-A  task automation app designed for use with the meta view app
+A  task automation app designed for co-usage with the meta view app
